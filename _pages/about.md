@@ -146,6 +146,7 @@ redirect_from:
   <ul class="service-list">
     <li>The ACM Web Conference (<a href="https://www2027.thewebconf.org/">WWW</a>) 2027.</li>
     <li>ACM SIGKDD Conference on Knowledge Discovery and Data Mining (<a href="https://kdd.org/">KDD</a>), (Ai4Sciences Track) 2026, 2027.</li>
+    <li>International Joint Conference on Artificial Intelligence (<a href="https://2027.ijcai.org/">IJCAI</a>), (AI4Science Track) 2027.</li>
   </ul>
   <h3 class="service-heading">Journal Reviewer</h3>
   <ul class="service-list">
